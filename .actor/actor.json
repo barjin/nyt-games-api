@@ -3,6 +3,7 @@
 	"name": "nyt-games-api",
 	"version": "0.0",
 	"buildTag": "latest",
+	"output": "./output_schema.json",
 	"environmentVariables": {},
 	"usesStandbyMode": true,
 	"webServerSchema": "./openapi.json"

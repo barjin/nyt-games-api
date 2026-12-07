@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "NYT Games puzzle data",
+  "description": "A regular run stores the requested puzzle in the default dataset. In Standby mode, the Actor serves the HTTP API described in its web server schema instead.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Puzzle",
+      "description": "Dataset with one item: game (the puzzle name), date (the requested date, or null for today's puzzle) and data (the puzzle as returned by the New York Times).",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
